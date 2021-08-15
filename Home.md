@@ -60,7 +60,7 @@
 ### Example
 ![waving](https://capsule-render.vercel.app/api?type=soft&height=200&text=🎸&&color=gradient)
 
-## Horney tips
+## Horney tips #1
 > https://github.com/pactumjs/pactum/blob/master/README.md
 
 ### Example
@@ -104,3 +104,12 @@
 </td>
 </tr>
 </table>
+
+## Horney tips #1
+
+### Example
+```bash
+![----------](https://raw.githubusercontent.com/pactumjs/pactum/master/assets/rainbow.png)
+```
+
+![----------](https://raw.githubusercontent.com/pactumjs/pactum/master/assets/rainbow.png)
