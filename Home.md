@@ -1,1 +1,55 @@
-Welcome to the chlee-tlowac wiki!
+<!-- README.md 에 사용된 레퍼런스 모음집 -->
+
+# `README.md` 에 사용된 기술 모음집
+
+## References 
+- [[ Dev.to ] 10 Standout GitHub Profile READMEs ](https://dev.to/github/10-standout-github-profile-readmes-h2o)
+- [[ Github ] EunChurn Park Profile ](https://github.com/eunchurn/eunchurn)
+
+
+## Tech Stack Badge
+> https://github.com/Ileriayo/markdown-badges
+
+### Example
+
+  <img alt="npm" src="https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white" />
+  <img alt="yarn" src="https://img.shields.io/badge/-yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white" />
+  <img alt="Gulp" src="https://img.shields.io/badge/-Gulp-CF4647?style=for-the-badge&logo=gulp&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="css3" src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="javascript" src="https://img.shields.io/badge/javascript-%23323330.svg?logo=Javascript&logoColor=%23F7DF1E&style=for-the-badge" alt="JavaScript" />
+  <img alt="Python" src="https://img.shields.io/badge/-python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?logo=react&logoColor=%2361dafb&style=for-the-badge" alt="React" />
+  <img alt="Electron" src="https://img.shields.io/badge/-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
+  <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=white" /> 
+  <img alt="Rollup" src="https://img.shields.io/badge/-Rollup-EC4A3F?style=for-the-badge&logo=rollup.js&logoColor=white" />
+  <img alt="Babel" src="https://img.shields.io/badge/babel-%23323330.svg?logo=babel&logoColor=%23f9dc3e&style=for-the-badge"/>
+  <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=white" />
+  <img alt="ESLint" src="https://img.shields.io/badge/-ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" />
+  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+
+
+## Visitor Counter 
+> https://github.com/sagar-viradiya/sagar-viradiya/blob/master/README.md
+
+![image](https://user-images.githubusercontent.com/58043975/129484389-abfc8c4a-21fc-4ed6-a474-0af949f1b367.png)
+
+## Github Stat, WakaTime, Repository Pinned, Blog Posting
+> https://github.com/anuraghazra/github-readme-stats
+
+### Example
+
+> Github PR stat card
+
+[![ChangHun Lee GitHub stats](https://github-readme-stats.vercel.app/api?username=chlee-tlowac&bg_color=282a36&title_color=fdaaaa&text_color=fdaaaa&icon_color=fdaaaa)](https://github.com/chlee-tlowac)
+
+> WakaTime stat card
+
+[![ChangHun Lee wakatime stats](https://github-readme-stats-nzp4ivrq9-florianbussmann.vercel.app/api/wakatime?username=tlowac&langs_count=8&layout=compact&bg_color=282a36&title_color=fdaaaa&text_color=fdaaaa&icon_color=fdaaaa)](https://github.com/chlee-tlowac)
+
+> project pinned
+<a href="https://github.com/chlee-tlowac/chlee-tlowac">
+        <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=chlee-tlowac&repo=chlee-tlowac&layout=compact&bg_color=282a36&title_color=fdaaaa&text_color=fdaaaa&icon_color=fdaaaa" />
+</a>
