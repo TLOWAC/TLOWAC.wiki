@@ -105,7 +105,7 @@
 </tr>
 </table>
 
-## Horney tips #1
+## Horney tips #2
 
 ### Example
 ```bash
