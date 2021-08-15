@@ -59,3 +59,48 @@
 
 ### Example
 ![waving](https://capsule-render.vercel.app/api?type=soft&height=200&text=🎸&&color=gradient)
+
+## Horney tips
+> https://github.com/pactumjs/pactum/blob/master/README.md
+
+### Example
+```html
+<table>
+<tr>
+<td>
+
+**PactumJS** is a REST API Testing Tool used to automate e2e, integration, contract & component (*or service level*) tests.
+
+- ⚡ Swift
+- 🎈 Lightweight
+- 🚀 Simple & Powerful
+- 🛠️ Compelling Mock Server
+- 💎 Elegant Data Management
+- 🔧 Extendable & Customizable
+- 📚 Clear & Comprehensive Testing Style
+- 🔗 Component, Contract & E2E testing of APIs
+
+</td>
+</tr>
+</table>
+```
+
+
+<table>
+<tr>
+<td>
+
+**PactumJS** is a REST API Testing Tool used to automate e2e, integration, contract & component (*or service level*) tests.
+
+- ⚡ Swift
+- 🎈 Lightweight
+- 🚀 Simple & Powerful
+- 🛠️ Compelling Mock Server
+- 💎 Elegant Data Management
+- 🔧 Extendable & Customizable
+- 📚 Clear & Comprehensive Testing Style
+- 🔗 Component, Contract & E2E testing of APIs
+
+</td>
+</tr>
+</table>
