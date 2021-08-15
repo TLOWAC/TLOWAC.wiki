@@ -3,9 +3,10 @@
 # `README.md` 에 사용된 기술 모음집
 
 ## References 
-- [[ Dev.to ] 10 Standout GitHub Profile READMEs ](https://dev.to/github/10-standout-github-profile-readmes-h2o)
-- [[ Github ] EunChurn Park Profile ](https://github.com/eunchurn/eunchurn)
-
+- [[ Dev.to ] 10 Standout GitHub Profile READMEs ](https://dev.to/github/10-standout-github-profile-readmes-h2o) ⭐⭐⭐⭐⭐ 
+- [[ Dev.to ] How to have an awesome GitHub profile ?](https://dev.to/supritha/how-to-have-an-awesome-github-profile-1969) ⭐⭐⭐
+- [[ Github ] EunChurn Park Profile ](https://github.com/eunchurn/eunchurn) ⭐⭐⭐
+- [[ Github ] About Me Generator 💯](https://github.com/rahulbanerjee26/githubProfileReadmeGenerator)
 
 ## Tech Stack Badge
 > https://github.com/Ileriayo/markdown-badges
@@ -53,3 +54,8 @@
 <a href="https://github.com/chlee-tlowac/chlee-tlowac">
         <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=chlee-tlowac&repo=chlee-tlowac&layout=compact&bg_color=282a36&title_color=fdaaaa&text_color=fdaaaa&icon_color=fdaaaa" />
 </a>
+
+## Banner 
+
+### Example
+![waving](https://capsule-render.vercel.app/api?type=soft&height=200&text=🎸&&color=gradient)
