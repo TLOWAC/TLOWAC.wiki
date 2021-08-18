@@ -5,7 +5,7 @@
 ## References 
 - [[ Dev.to ] 10 Standout GitHub Profile READMEs ](https://dev.to/github/10-standout-github-profile-readmes-h2o) ⭐⭐⭐⭐⭐ 
 - [[ Dev.to ] How to have an awesome GitHub profile ?](https://dev.to/supritha/how-to-have-an-awesome-github-profile-1969) ⭐⭐⭐
-- [[ Github awesome github profile ]](https://awesomegithubprofile.tech/) ⭐⭐⭐⭐⭐
+- [[ Github ] awesome github profile](https://awesomegithubprofile.tech/) ⭐⭐⭐⭐⭐
 - [[ Github ] EunChurn Park Profile ](https://github.com/eunchurn/eunchurn) ⭐⭐⭐
 - [[ Github ] About Me Generator 💯](https://github.com/rahulbanerjee26/githubProfileReadmeGenerator)
 
