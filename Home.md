@@ -114,3 +114,47 @@
 ```
 
 ![----------](https://raw.githubusercontent.com/pactumjs/pactum/master/assets/rainbow.png)
+
+## Horney tips #3
+setting TechStack Using `https://icons8.com/icon/set/html/color`
+if you want use like `html5` then you must be called like `html-5`
+
+### Example
+```
+## 🛠 Tech Stack
+
+![Bash](https://img.icons8.com/plasticine/30/bash.png)
+![Console](https://img.icons8.com/color/30/console.png)
+![Docker](https://img.icons8.com/color/30/docker.png)
+![Html](https://img.icons8.com/color/30/html-5.png)
+![Css](https://img.icons8.com/color/30/css3.png)
+![JavaScript](https://img.icons8.com/color/30/javascript.png)
+![Linux](https://img.icons8.com/color/30/linux.png)
+![Mac](https://img.icons8.com/color/30/mac-client.png)
+![Git](https://img.icons8.com/color/30/git.png)
+![NodeJS](https://img.icons8.com/color/30/nodejs.png)
+![Typescript](https://img.icons8.com/color/30/typescript.png)
+![ReactJS](https://img.icons8.com/ios-glyphs/30/000000/react.png)
+![Apollo](https://img.icons8.com/color/30/apollo.png)
+![Graphql](https://img.icons8.com/color/30/graphql.png)
+![NPM](https://img.icons8.com/color/30/npm.png)
+![Ubuntu](https://img.icons8.com/color/30/ubuntu--v1.png)
+
+```
+
+![Bash](https://img.icons8.com/plasticine/30/bash.png)
+![Console](https://img.icons8.com/color/30/console.png)
+![Docker](https://img.icons8.com/color/30/docker.png)
+![Html](https://img.icons8.com/color/30/html-5.png)
+![Css](https://img.icons8.com/color/30/css3.png)
+![JavaScript](https://img.icons8.com/color/30/javascript.png)
+![Linux](https://img.icons8.com/color/30/linux.png)
+![Mac](https://img.icons8.com/color/30/mac-client.png)
+![Git](https://img.icons8.com/color/30/git.png)
+![NodeJS](https://img.icons8.com/color/30/nodejs.png)
+![Typescript](https://img.icons8.com/color/30/typescript.png)
+![ReactJS](https://img.icons8.com/ios-glyphs/30/000000/react.png)
+![Apollo](https://img.icons8.com/color/30/apollo.png)
+![Graphql](https://img.icons8.com/color/30/graphql.png)
+![NPM](https://img.icons8.com/color/30/npm.png)
+![Ubuntu](https://img.icons8.com/color/30/ubuntu--v1.png)
