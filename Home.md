@@ -158,3 +158,9 @@ if you want use like `html5` then you must be called like `html-5`
 ![Graphql](https://img.icons8.com/color/30/graphql.png)
 ![NPM](https://img.icons8.com/color/30/npm.png)
 ![Ubuntu](https://img.icons8.com/color/30/ubuntu--v1.png)
+
+## Horney tips #3
+> https://github.com/kefranabg/readme-md-generator
+
+### Example
+![image](https://user-images.githubusercontent.com/58043975/156931995-5d57f63a-9f68-49b5-81d9-7653ce700ebf.png)
